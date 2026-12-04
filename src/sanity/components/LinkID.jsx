@@ -4,11 +4,7 @@ import { Stack, Text } from '@sanity/ui'
 import { useFormValue } from 'sanity'
 
 export function LinkIdInput(props) {
-  const {
-    inputProps: { onChange },
-    value = '',
-    path,
-  } = props
+  const { path } = props
 
   // Get the parent object (the button) using useFormValue
   const buttonObj = useFormValue(path.slice(0, -1)) || {}

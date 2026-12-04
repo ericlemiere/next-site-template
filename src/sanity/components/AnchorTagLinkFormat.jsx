@@ -1,9 +1,6 @@
-import { Text, Radio, useTheme } from "@sanity/ui";
+import { useTheme } from "@sanity/ui";
 
-export const AnchorTagLinkFormat = (props) => {
-  const { elementProps, onChange, schemaType, validation, value = "" } = props;
-  const { id, onBlur, onFocus, placeholder, readOnly, ref } = elementProps;
-
+export const AnchorTagLinkFormat = () => {
   const theme = useTheme();
   const darkMode = theme.sanity?.color?.dark || theme.sanity?.v2?.color?._dark;
 

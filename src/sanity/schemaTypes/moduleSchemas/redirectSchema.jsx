@@ -1,6 +1,6 @@
 import { FaDirections } from "react-icons/fa";
 
-export default {
+const redirectSchema = {
   name: "redirect",
   title: "Redirect",
   type: "object",
@@ -114,3 +114,5 @@ export default {
     },
   },
 };
+
+export default redirectSchema;

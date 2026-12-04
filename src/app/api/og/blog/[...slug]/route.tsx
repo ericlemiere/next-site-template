@@ -1,10 +1,8 @@
-import { ImageResponse } from "@vercel/og";
+import { ImageResponse } from "next/og";
 import { NextRequest } from "next/server";
 import { client } from "@/sanity/lib/client";
 import { COLOR } from "@/utils/constants/colors";
 import groq from "groq";
-
-export const runtime = "edge";
 
 // Query to fetch blog post data for OG image
 const blogOgQuery = groq`
@@ -21,7 +19,7 @@ const blogOgQuery = groq`
 
 export async function GET(
   request: NextRequest,
-  { params }: { params: Promise<{ slug: string | string[] }> }
+  { params }: { params: Promise<{ slug: string | string[] }> },
 ) {
   try {
     const resolvedParams = await params;
@@ -63,7 +61,7 @@ export async function GET(
 
     // TODO: Change to custom font
     const fontData = await fetch(
-      "https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuFuYMZhrib2Bg-4.ttf"
+      "https://fonts.gstatic.com/s/inter/v13/UcCO3FwrK3iLTeHuS_fvQtMwCp50KnMw2boKoduKmMEVuFuYMZhrib2Bg-4.ttf",
     ).then((res) => res.arrayBuffer());
 
     return new ImageResponse(
@@ -217,7 +215,7 @@ export async function GET(
           : {
               "Cache-Control": "public, max-age=31536000, immutable",
             },
-      }
+      },
     );
   } catch (error) {
     console.error("Error generating OG image:", error);

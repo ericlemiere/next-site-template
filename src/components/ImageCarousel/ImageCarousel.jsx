@@ -73,8 +73,7 @@ export const ImageCarousel = ({ data = {} }) => {
   // Autoplay Progress Bar
   // ========================================================================
   const progressNode = useRef(null);
-  const { autoplayIsPlaying, toggleAutoplay, onAutoplayButtonClick } =
-    useAutoplay(emblaApi);
+  useAutoplay(emblaApi);
   const { showAutoplayProgress } = useAutoplayProgress(emblaApi, progressNode);
 
   // ========================================================================

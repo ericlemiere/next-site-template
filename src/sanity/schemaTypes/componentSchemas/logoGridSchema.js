@@ -5,7 +5,6 @@ import {
 } from "../../../utils/helpers/sanity-helpers";
 import { COLORS } from "../../../utils/constants/colors";
 import { schemaGroup } from "../../../utils/constants/schema";
-import { richTextOptions } from "@/utils/helpers/richTextOptions";
 
 const logoGridSchema = {
   name: "logoGrid",

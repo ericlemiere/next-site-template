@@ -72,10 +72,10 @@ const pageSchema = {
             <div>
               The Meta Title is the title that appears in search engine results
               and browser tabs. If left empty, the Navigation Name will be used
-              (e.g., "About" or "Contact"). While this may suffice for simple
+              (e.g., “About” or “Contact”). While this may suffice for simple
               pages, a more descriptive meta title can significantly improve SEO
-              and click-through rates. For example, instead of just "About", you
-              might use "About Our Company - Mission & Values" to provide more
+              and click-through rates. For example, instead of just “About”, you
+              might use “About Our Company - Mission & Values” to provide more
               context to search engines and users. Consider adding a custom meta
               title when you want to include keywords, provide more detail, or
               make the page more appealing in search results. Ideally less than
@@ -113,10 +113,10 @@ const pageSchema = {
             <summary>What is a Meta Description?</summary>
             <div>
               The Meta Description is a brief summary of the page content that
-              appears below the title in search engine results. While it doesn't
+              appears below the title in search engine results. While it doesn’t
               directly impact search rankings, it plays a crucial role in
               attracting clicks from search results by providing users with a
-              preview of what they'll find on the page. A compelling meta
+              preview of what they’ll find on the page. A compelling meta
               description can significantly improve click-through rates. Ideally
               between 50 and 150 characters.
             </div>

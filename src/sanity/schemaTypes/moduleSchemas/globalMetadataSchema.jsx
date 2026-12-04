@@ -1,4 +1,4 @@
-export default {
+const globalMetadataSchema = {
   name: "globalMetadata",
   type: "object",
   title: "Meta Content",
@@ -9,7 +9,7 @@ export default {
       title: "Global Meta Title",
       description: (
         <div>
-          This will be appended to each page's navigation name.
+          This will be appended to each page’s navigation name.
           <div> Ex: About Us | Global Meta Title</div>
         </div>
       ),
@@ -37,3 +37,5 @@ export default {
     },
   },
 };
+
+export default globalMetadataSchema;

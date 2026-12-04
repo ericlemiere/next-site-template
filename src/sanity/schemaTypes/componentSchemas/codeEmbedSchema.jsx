@@ -7,7 +7,7 @@ import {
 } from "../../../utils/helpers/sanity-helpers";
 import { schemaGroup } from "../../../utils/constants/schema";
 
-export default {
+const codeEmbedSchema = {
   name: "codeEmbed",
   type: "object",
   title: "Code Embed",
@@ -128,3 +128,5 @@ export default {
     },
   },
 };
+
+export default codeEmbedSchema;

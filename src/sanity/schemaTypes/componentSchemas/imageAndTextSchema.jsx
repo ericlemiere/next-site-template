@@ -1,4 +1,3 @@
-import { CustomMessageDisplay } from "../../components/CustomMessageDisplay";
 import {
   advancedGroupOptions,
   GroupHeading,
@@ -136,7 +135,7 @@ const imageAndTextSchema = {
           <br />
           <p>
             <span style={{ fontWeight: "bold" }}>Natural:</span> Keeps the
-            image's original or cropped aspect ratio.
+            image’s original or cropped aspect ratio.
           </p>
           <br />
           <p>

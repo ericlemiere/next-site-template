@@ -4,7 +4,6 @@ import { inputClassString } from "@/modules/InputText/InputText";
 
 export const InputSelect = ({
   name,
-  label,
   error,
   inputRef,
   currentValue,

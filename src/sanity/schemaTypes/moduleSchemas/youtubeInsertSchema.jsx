@@ -1,5 +1,5 @@
 import { FaYoutube } from "react-icons/fa6";
-export default {
+const youtubeInsertSchema = {
   name: "youtubeInsert",
   type: "object",
   title: "YouTube Video Insert",
@@ -43,3 +43,5 @@ export default {
     },
   },
 };
+
+export default youtubeInsertSchema;

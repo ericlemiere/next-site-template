@@ -5,12 +5,10 @@ export const inputClassString = `relative w-full h-full text-body1 outline-prima
 
 export const InputText = ({
   name,
-  label,
   type,
   register,
   validations,
   className = "",
-  currentValue = "",
   error = false,
   disabled,
   testId,

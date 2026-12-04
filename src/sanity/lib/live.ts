@@ -7,7 +7,7 @@ import {
   resolvePerspectiveFromCookies,
   resolveVariantFromCookies,
 } from "next-sanity/live";
-import type { ClientReturn } from "next-sanity";
+import type { ClientReturn, QueryParams } from "next-sanity";
 import { client } from "./client";
 import { token } from "./token";
 
@@ -42,7 +42,7 @@ const draftFetch: LiveFetch = async ({
   requestTag = "next-loader.fetch.draft",
 }) => {
   const jar = await cookies();
-  const { result, resultSourceMap } = await client.fetch(query, await params, {
+  const { result, resultSourceMap } = await client.fetch(query, (await params) as QueryParams, {
     filterResponse: false,
     perspective:
       perspective ?? (await resolvePerspectiveFromCookies({ cookies: jar })),

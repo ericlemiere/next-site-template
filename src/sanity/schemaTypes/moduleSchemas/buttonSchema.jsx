@@ -10,7 +10,7 @@ import { TbChartDots3 } from "react-icons/tb";
 
 import ButtonObjectInput from "../../components/ButtonObjectInput";
 
-export default {
+const buttonSchema = {
   name: "button",
   type: "object",
   title: "Button",
@@ -202,3 +202,5 @@ export default {
     },
   },
 };
+
+export default buttonSchema;

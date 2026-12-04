@@ -13,7 +13,7 @@ import { PiBreadFill } from "react-icons/pi";
 import { FcGoogle } from "react-icons/fc";
 
 // https://www.sanity.io/docs/structure-builder-cheat-sheet
-export const structure: StructureResolver = (S, context) =>
+export const structure: StructureResolver = (S) =>
   S.list()
     .title("Site Structure")
     .items([

@@ -3,10 +3,8 @@ import { inputClassString } from "@/modules/InputText/InputText";
 
 export const InputTextarea = ({
   name,
-  label,
   register,
   className = "",
-  currentValue = "",
   error,
   validations,
 }) => {

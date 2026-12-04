@@ -1,4 +1,4 @@
-import { useTheme, Stack, Text, Card } from "@sanity/ui";
+import { Stack, Text, Card } from "@sanity/ui";
 import { SANITY_COLORS } from "@/utils/constants/colors";
 import styles from "./CustomField.module.css";
 import BooleanSegmentedField from "./BooleanSegmentedField";

@@ -2,7 +2,7 @@ import { schemaGroup } from "../../../utils/constants/schema";
 import { DocumentIcon } from "@sanity/icons/Document";
 import { createLogoField } from "../../lib/createLogoField";
 
-export default {
+const headerSchema = {
   name: "header",
   type: "document",
   title: "Header",
@@ -145,3 +145,5 @@ export default {
     },
   ],
 };
+
+export default headerSchema;

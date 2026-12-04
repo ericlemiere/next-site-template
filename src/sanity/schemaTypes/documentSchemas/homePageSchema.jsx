@@ -5,7 +5,7 @@ import { DocumentIcon } from "@sanity/icons/Document";
 import { HomeIcon } from "@sanity/icons/Home";
 import { SchemaIcon } from "@sanity/icons/Schema";
 
-export default {
+const homePageSchema = {
   name: "homePage",
   type: "document",
   title: "Home Page",
@@ -96,3 +96,5 @@ export default {
     },
   },
 };
+
+export default homePageSchema;

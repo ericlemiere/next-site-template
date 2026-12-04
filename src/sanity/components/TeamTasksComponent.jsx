@@ -16,7 +16,6 @@ import { MenuButton, Menu, MenuItem } from "@sanity/ui/menu";
 import { TrashIcon } from "@sanity/icons/Trash";
 import { AddIcon } from "@sanity/icons/Add";
 import { EditIcon } from "@sanity/icons/Edit";
-import { SyncIcon } from "@sanity/icons/Sync";
 import { CalendarIcon } from "@sanity/icons/Calendar";
 import { EllipsisHorizontalIcon } from "@sanity/icons/EllipsisHorizontal";
 import { ChevronDownIcon } from "@sanity/icons/ChevronDown";
@@ -175,7 +174,7 @@ const TeamTasksComponent = () => {
         subscription = client
           .listen(`*[_type in ["teamTask", "teamNotes"]]`)
           .subscribe({
-            next: (update) => {
+            next: () => {
               // Only fetch if it's not a mutation we initiated
               if (!saving) {
                 fetchData();

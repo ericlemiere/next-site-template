@@ -130,7 +130,7 @@ const newsletterFormSchema = {
       description: (
         <>
           Select or create a page to redirect to after successful form
-          submission. We recommend using a dedicated "Thank You" page if you're
+          submission. We recommend using a dedicated “Thank You” page if you’re
           tracking conversions with analytics.
           <br />
           <br />

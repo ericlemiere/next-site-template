@@ -41,7 +41,7 @@ const MuxLogo = () => (
   </div>
 );
 
-export default {
+const videoMuxSchema = {
   name: "videoMux",
   type: "object",
   title: "Mux Video Plugin",
@@ -236,3 +236,5 @@ export default {
     },
   },
 };
+
+export default videoMuxSchema;

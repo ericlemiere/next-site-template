@@ -16,12 +16,6 @@ const ButtonObjectInput = React.forwardRef((props, ref) => {
   const useStandardComponent =
     props?.schemaType?.options?.useStandardComponent || false;
 
-  // If useStandardComponent is true, render the default ObjectInput
-  // This is useful for when using an array of buttons
-  if (useStandardComponent) {
-    return <ObjectInput {...props} ref={ref} />;
-  }
-
   let buttonColor = value?.buttonColor || "";
   // Convert buttonColor value to its corresponding title for display
   for (const option of defaultButtonColorOptions) {
@@ -32,6 +26,9 @@ const ButtonObjectInput = React.forwardRef((props, ref) => {
   }
 
   useEffect(() => {
+    // The standard ObjectInput (rendered below) manages its own fields
+    if (useStandardComponent) return;
+
     if (!value || !value.text) {
       // If there's no text, clear the buttonId
       if (value?.buttonId) {
@@ -57,7 +54,13 @@ const ButtonObjectInput = React.forwardRef((props, ref) => {
     if (buttonId !== newButtonId) {
       onChange(set(newButtonId, ["buttonId"]));
     }
-  }, [value?.text, value?.__randomId, value?.buttonId, onChange]);
+  }, [useStandardComponent, value?.text, value?.__randomId, value?.buttonId, onChange]);
+
+  // If useStandardComponent is true, render the default ObjectInput
+  // This is useful for when using an array of buttons
+  if (useStandardComponent) {
+    return <ObjectInput {...props} ref={ref} />;
+  }
 
   function isButtonEmpty(value) {
     if (!value) return true;

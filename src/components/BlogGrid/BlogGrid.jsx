@@ -78,14 +78,11 @@ export const BlogGrid = ({ data = {}, loading }) => {
 
   const filterSet = new Set();
 
-  grid?.length > 0 &&
-    grid.forEach((post) => {
-      if (!post?.tags) return;
-
-      post.tags?.forEach((tag) => {
-        filterSet.add(cleanString(tag?.tagName)?.toLowerCase());
-      });
+  grid.forEach((post) => {
+    post?.tags?.forEach((tag) => {
+      filterSet.add(cleanString(tag?.tagName)?.toLowerCase());
     });
+  });
 
   const filterTags = Array.from(filterSet);
 

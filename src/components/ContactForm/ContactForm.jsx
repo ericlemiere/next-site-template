@@ -53,7 +53,6 @@ export const ContactForm = ({ data = {}, isSandbox = false }) => {
     watch,
     clearErrors,
     setValue,
-    setError,
   } = useForm({
     mode: "onTouched",
   });

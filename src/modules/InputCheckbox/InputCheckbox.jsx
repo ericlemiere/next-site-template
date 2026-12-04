@@ -10,7 +10,6 @@ export const InputCheckbox = ({
   className = "",
   submitted,
   onChange,
-  label,
 }) => {
   const [selectedValues, setSelectedValues] = useState([]);
 

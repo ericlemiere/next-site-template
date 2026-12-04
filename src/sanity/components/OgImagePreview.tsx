@@ -98,11 +98,11 @@ export function OgImagePreview() {
             height: "auto",
             display: imageLoaded ? "block" : "none",
           }}
-          onLoad={(e) => {
+          onLoad={() => {
             setImageLoaded(true);
             setImageError(false);
           }}
-          onError={(e) => {
+          onError={() => {
             console.error("OG Image failed to load:", ogImageUrl);
             setImageError(true);
             setImageLoaded(false);
